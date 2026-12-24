@@ -1,0 +1,33 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.script.bible'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.script.bible'
+        minSdk 14          // Android 4.0
+        targetSdk 33
+        versionCode 4
+        versionName '1.2.1'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
+// No dependencies on purpose: plain framework Java, works on Android 4.0.

@@ -1,0 +1,39 @@
+{
+ "translations": [
+  {
+   "id": "niv",
+   "name": "NIV",
+   "lang": "en"
+  },
+  {
+   "id": "ehv",
+   "name": "EHV",
+   "lang": "en"
+  },
+  {
+   "id": "esv",
+   "name": "ESV",
+   "lang": "en"
+  },
+  {
+   "id": "oeb",
+   "name": "OEB",
+   "lang": "en"
+  },
+  {
+   "id": "opv",
+   "name": "OPV",
+   "lang": "fa"
+  },
+  {
+   "id": "opcb",
+   "name": "OPCB",
+   "lang": "fa"
+  },
+  {
+   "id": "avd",
+   "name": "AVD",
+   "lang": "ar"
+  }
+ ]
+}
